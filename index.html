@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elara Home Studio | Premium Interior Design</title>
+    <meta name="description" content="Elegant and modern interior design services by Elara Home Studio. Creating spaces that inspire.">
+    <!-- FontAwesome for Icons (Optional, using CDN for now or text) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  </head>
+  <body>
+    <div id="app">
+      
+      <!-- Header -->
+      <header class="header">
+        <div class="container header-container">
+          <a href="#" class="logo">Elara Home Studio</a>
+          <nav class="nav">
+            <ul class="nav-list">
+              <li><a href="#about" class="nav-link">About</a></li>
+              <li><a href="#services" class="nav-link">Services</a></li>
+              <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+              <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+          </nav>
+          <!-- Mobile Menu Toggle -->
+          <button class="mobile-toggle" aria-label="Toggle Navigation">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+          <div class="hero-bg">
+            <!-- Using the SVG placeholder -->
+            <img src="/images/hero-bg.jpg" alt="Modern Interior Background" class="hero-img">
+          </div>
+          <div class="hero-content container">
+            <h1 class="hero-title fade-in-up">Elevating Home Interiors</h1>
+            <p class="hero-subtitle fade-in-up delay-1">Sophisticated design for modern living. We create spaces that reflect your unique story with elegance and warmth.</p>
+            <a href="#portfolio" class="btn hero-btn fade-in-up delay-2">View Projects</a>
+          </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding">
+          <div class="container about-container">
+            <div class="about-image reveal-left">
+              <!-- Placeholder for Designer Image -->
+              <div class="img-placeholder" style="background-color: #ddd; height: 500px; width: 100%; display: flex; align-items: center; justify-content: center; color: #777;">Designer Image</div>
+            </div>
+            <div class="about-text reveal-right">
+              <h2 class="section-title">Philosophy & Approach</h2>
+              <p>At Elara Home Studio, we believe that a home is more than just a place to live—it's a sanctuary. Our design philosophy centers on the balance between functionality and aesthetic beauty.</p>
+              <p>With over a decade of experience in residential and commercial design, we bring a keen eye for detail and a passion for creating harmonious environments. We listen to your needs and translate them into spaces that feel both luxurious and inviting.</p>
+              <div class="signature">Elara Vance</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section-padding bg-off-white">
+          <div class="container">
+            <h2 class="section-title text-center">Our Services</h2>
+            <div class="services-grid">
+              <div class="service-card reveal-up">
+                <div class="service-icon"><i class="fas fa-home"></i></div>
+                <h3>Residential Design</h3>
+                <p>Full-service interior design for new builds and renovations, from concept to completion.</p>
+              </div>
+              <div class="service-card reveal-up delay-1">
+                <div class="service-icon"><i class="fas fa-ruler-combined"></i></div>
+                <h3>Space Planning</h3>
+                <p>Optimizing layouts to maximize flow, functionality, and comfort in every room.</p>
+              </div>
+              <div class="service-card reveal-up delay-2">
+                <div class="service-icon"><i class="fas fa-palette"></i></div>
+                <h3>Custom Interiors</h3>
+                <p>Bespoke furniture selection, color consultation, and material sourcing for a unique look.</p>
+              </div>
+              <div class="service-card reveal-up delay-3">
+                <div class="service-icon"><i class="fas fa-clipboard-check"></i></div>
+                <h3>Renovation Consulting</h3>
+                <p>Expert guidance through the renovation process, ensuring your vision is realized.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio section-padding">
+          <div class="container">
+            <h2 class="section-title text-center">Selected Projects</h2>
+            <div class="portfolio-grid">
+              <div class="portfolio-item reveal-up">
+                <img src="/images/portfolio-1.jpg" alt="Modern Kitchen" class="portfolio-img">
+                <div class="portfolio-overlay">
+                  <h3>Modern Kitchen</h3>
+                  <p>Residential • 2024</p>
+                </div>
+              </div>
+              <div class="portfolio-item reveal-up delay-1">
+                <img src="/images/portfolio-2.jpg" alt="Master Bedroom" class="portfolio-img">
+                <div class="portfolio-overlay">
+                  <h3>Serene Master Suite</h3>
+                  <p>Residential • 2023</p>
+                </div>
+              </div>
+              <div class="portfolio-item reveal-up delay-2">
+                <img src="/images/portfolio-3.jpg" alt="Luxury Bathroom" class="portfolio-img">
+                <div class="portfolio-overlay">
+                  <h3>Spa Bathroom</h3>
+                  <p>Renovation • 2023</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials section-padding bg-off-white">
+          <div class="container">
+            <h2 class="section-title text-center">Client Words</h2>
+            <div class="testimonials-slider">
+              <div class="testimonial-card">
+                <p class="quote">"Elara Home Studio transformed our house into a dream home. The attention to detail and ability to capture our style was incredible."</p>
+                <cite>— Sarah & James M.</cite>
+              </div>
+              <!-- Add more testimonials if needed (carousel logic in JS) -->
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+          <div class="container contact-container">
+            <div class="contact-info reveal-left">
+              <h2 class="section-title">Let's Create Together</h2>
+              <p>Ready to start your design journey? Get in touch to schedule a consultation.</p>
+              <ul class="contact-list">
+                <li><i class="fas fa-envelope"></i> hello@elarahomestudio.com</li>
+                <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                <li><i class="fas fa-map-marker-alt"></i> 123 Design Avenue, Creative City</li>
+              </ul>
+            </div>
+            <form id="contact-form" class="contact-form reveal-right">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required placeholder="Your Name">
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="Your Email">
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required placeholder="Tell us about your project"></textarea>
+              </div>
+              <button type="submit" class="btn">Send Message</button>
+            </form>
+          </div>
+        </section>
+
+      </main>
+
+      <footer class="footer">
+        <div class="container footer-container">
+          <div class="footer-logo">Elara Home Studio</div>
+          <div class="footer-links">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a>
+            <a href="#"><i class="fab fa-houzz"></i></a>
+          </div>
+          <div class="copyright">&copy; 2026 Elara Home Studio. All rights reserved.</div>
+        </div>
+      </footer>
+
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
